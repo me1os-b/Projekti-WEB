@@ -1,9 +1,40 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anili — Car rental</title>
+    <meta
+      name="description"
+      content="Choose your dates, compare cars and book online. Clear prices, no surprises at the counter."
+    />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body></body>
 </html>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="Anili home">
+        <span class="brand__mark">R</span>Anili Car Rental
+      </a>
+
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav__toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav__burger" aria-hidden="true"
+        ><span></span
+      ></label>
+
+      <nav class="nav__links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="login.html" class="nav__login">Login</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+</body>
