@@ -460,3 +460,22 @@ section.block {
   font-size: 15px;
   margin-top: 6px;
 }
+.cta {
+  background: var(--surface-dark);
+  color: var(--on-dark);
+  border-radius: var(--radius-xl);
+  padding: clamp(28px, 5vw, 48px);
+}
+.cta .display-2 {
+  max-width: 560px;
+}
+.cta p {
+  color: var(--on-dark-muted);
+  margin: 14px 0 28px;
+  max-width: 480px;
+}
+.cta__row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
