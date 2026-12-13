@@ -205,3 +205,90 @@ body {
   background: var(--fg);
   color: #fff;
 }
+.nav__toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.nav__burger {
+  display: none;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.nav__burger span,
+.nav__burger span::before,
+.nav__burger span::after {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--fg);
+  position: relative;
+}
+.nav__burger span::before,
+.nav__burger span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+.nav__burger span::before {
+  top: -6px;
+}
+.nav__burger span::after {
+  top: 6px;
+}
+.nav__toggle:checked + .nav__burger span {
+  background: transparent;
+}
+.nav__toggle:checked + .nav__burger span::before {
+  transform: translateY(6px) rotate(45deg);
+}
+.nav__toggle:checked + .nav__burger span::after {
+  transform: translateY(-6px) rotate(-45deg);
+}
+.nav__toggle:focus-visible + .nav__burger {
+  outline: 2px solid var(--accent);
+}
+@media (max-width: 760px) {
+  .nav__burger {
+    display: flex;
+  }
+  .nav__links {
+    display: none;
+    position: fixed;
+    inset: var(--nav-h) 0 0 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px var(--gutter) 32px;
+    background: var(--bg);
+  }
+  .nav__toggle:checked ~ .nav__links {
+    display: flex;
+  }
+  .nav__links a {
+    padding: 18px 6px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--fg);
+    background: none !important;
+  }
+  .nav__links a.nav__login {
+    margin: 24px 0 0;
+    border: none;
+    border-radius: var(--radius-pill);
+    text-align: center;
+    background: var(--fg) !important;
+    color: #fff;
+    padding: 16px;
+  }
+}
+
+main {
+  padding-top: var(--nav-h);
+}
