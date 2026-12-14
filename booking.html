@@ -21,7 +21,12 @@
           stroke-linecap="round"
           stroke-linejoin="round"
         />
-        <path d="M42 128L330 128" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+        <path
+          d="M42 128L330 128"
+          stroke="currentColor"
+          stroke-width="4"
+          stroke-linecap="round"
+        />
         <path
           d="M100 60L120 26C123 21 128 18 134 18L246 18C252 18 257 21 260 26L282 60"
           stroke="currentColor"
@@ -29,16 +34,77 @@
           stroke-linecap="round"
           stroke-linejoin="round"
         />
-        <path d="M108 58L124 27L258 27L276 58Z" fill="currentColor" fillOpacity=".07" />
-        <line x1="191" y1="27" x2="191" y2="58" stroke="currentColor" strokeOpacity=".3" strokeWidth="2" />
-        <path d="M56 96L326 96" stroke="currentColor" strokeOpacity=".22" strokeWidth="2" />
-        <path d="M186 96L186 128" stroke="currentColor" strokeOpacity=".16" strokeWidth="2" />
-        <rect x="150" y="86" width="22" height="4" rx="2" fill="currentColor" fillOpacity=".55" />
-        <path d="M96 58C92 53 92 47 98 44" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-        <circle cx="100" cy="128" r="22" fill="#fff" stroke="currentColor" strokeWidth="4" />
-        <circle cx="100" cy="128" r="9" stroke="currentColor" strokeWidth="2.5" />
-        <circle cx="300" cy="128" r="22" fill="#fff" stroke="currentColor" strokeWidth="4" />
-        <circle cx="300" cy="128" r="9" stroke="currentColor" strokeWidth="2.5" />
+        <path
+          d="M108 58L124 27L258 27L276 58Z"
+          fill="currentColor"
+          fillOpacity=".07"
+        />
+        <line
+          x1="191"
+          y1="27"
+          x2="191"
+          y2="58"
+          stroke="currentColor"
+          strokeOpacity=".3"
+          strokeWidth="2"
+        />
+        <path
+          d="M56 96L326 96"
+          stroke="currentColor"
+          strokeOpacity=".22"
+          strokeWidth="2"
+        />
+        <path
+          d="M186 96L186 128"
+          stroke="currentColor"
+          strokeOpacity=".16"
+          strokeWidth="2"
+        />
+        <rect
+          x="150"
+          y="86"
+          width="22"
+          height="4"
+          rx="2"
+          fill="currentColor"
+          fillOpacity=".55"
+        />
+        <path
+          d="M96 58C92 53 92 47 98 44"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+        />
+        <circle
+          cx="100"
+          cy="128"
+          r="22"
+          fill="#fff"
+          stroke="currentColor"
+          strokeWidth="4"
+        />
+        <circle
+          cx="100"
+          cy="128"
+          r="9"
+          stroke="currentColor"
+          strokeWidth="2.5"
+        />
+        <circle
+          cx="300"
+          cy="128"
+          r="22"
+          fill="#fff"
+          stroke="currentColor"
+          strokeWidth="4"
+        />
+        <circle
+          cx="300"
+          cy="128"
+          r="9"
+          stroke="currentColor"
+          strokeWidth="2.5"
+        />
       </symbol>
     </svg>
 
@@ -257,5 +323,134 @@
               </p>
             </div>
           </div>
+          <form class="book-form" action="#" method="post">
+            <h2>Book this car</h2>
+            <input type="hidden" name="car" value="Skoda Kodiaq" />
+            <div class="form-row">
+              <div class="field">
+                <label for="from-kodiaq">Pick-up</label
+                ><input id="from-kodiaq" name="from" type="date" required />
+              </div>
+              <div class="field">
+                <label for="to-kodiaq">Return</label
+                ><input id="to-kodiaq" name="to" type="date" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="name-kodiaq">Full name</label
+              ><input
+                id="name-kodiaq"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="email-kodiaq">Email</label
+              ><input
+                id="email-kodiaq"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="phone-kodiaq">Phone</label
+              ><input
+                id="phone-kodiaq"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required
+              />
+            </div>
+            <button class="btn btn--primary" type="submit">
+              Confirm booking
+            </button>
+            <p class="book-note">€58 per day · you only pay at pick-up</p>
+          </form>
+        </section>
+        <section class="car-panel" id="rav4">
+          <div class="car-box">
+            <div class="car-box__media">
+              <span class="badge">SUV</span>
+              <svg
+                viewBox="0 0 400 170"
+                style="color: #0052cc"
+                role="img"
+                aria-label="Hybrid SUV"
+              >
+                <use href="#car" />
+              </svg>
+            </div>
+            <div class="car-box__body">
+              <p class="slide__meta">2024 · Automatic</p>
+              <h1>Toyota RAV4</h1>
+              <div class="price">€64 <small>/day</small></div>
+              <div class="car-box__list">
+                <div><span>Seats</span><strong>5</strong></div>
+                <div><span>Fuel</span><strong>Hybrid</strong></div>
+                <div><span>Gearbox</span><strong>Automatic</strong></div>
+                <div><span>Year</span><strong>2024</strong></div>
+              </div>
+              <p class="lead" style="font-size: 14px">
+                Free cancellation before pick-up. Full tank, A/C and 24/7
+                roadside support included.
+              </p>
+            </div>
+          </div>
+          <form class="book-form" action="#" method="post">
+            <h2>Book this car</h2>
+            <input type="hidden" name="car" value="Toyota RAV4" />
+            <div class="form-row">
+              <div class="field">
+                <label for="from-rav4">Pick-up</label
+                ><input id="from-rav4" name="from" type="date" required />
+              </div>
+              <div class="field">
+                <label for="to-rav4">Return</label
+                ><input id="to-rav4" name="to" type="date" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="name-rav4">Full name</label
+              ><input
+                id="name-rav4"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="email-rav4">Email</label
+              ><input
+                id="email-rav4"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="phone-rav4">Phone</label
+              ><input
+                id="phone-rav4"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required
+              />
+            </div>
+            <button class="btn btn--primary" type="submit">
+              Confirm booking
+            </button>
+            <p class="book-note">€64 per day · you only pay at pick-up</p>
+          </form>
+        </section>
+      </div>
+    </main>
   </body>
 </html>
