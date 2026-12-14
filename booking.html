@@ -101,6 +101,83 @@
               </p>
             </div>
           </div>
-
+          <form class="book-form" action="#" method="post">
+            <h2>Book this car</h2>
+            <input type="hidden" name="car" value="Volkswagen Polo" />
+            <div class="form-row">
+              <div class="field">
+                <label for="from-polo">Pick-up</label
+                ><input id="from-polo" name="from" type="date" required />
+              </div>
+              <div class="field">
+                <label for="to-polo">Return</label
+                ><input id="to-polo" name="to" type="date" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="name-polo">Full name</label
+              ><input
+                id="name-polo"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="email-polo">Email</label
+              ><input
+                id="email-polo"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="phone-polo">Phone</label
+              ><input
+                id="phone-polo"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required
+              />
+            </div>
+            <button class="btn btn--primary" type="submit">
+              Confirm booking
+            </button>
+            <p class="book-note">€35 per day · you only pay at pick-up</p>
+          </form>
+        </section>
+        <section class="car-panel" id="cclass">
+          <div class="car-box">
+            <div class="car-box__media">
+              <span class="badge">Comfort</span>
+              <svg
+                viewBox="0 0 400 170"
+                style="color: #0a2d6e"
+                role="img"
+                aria-label="Sedan"
+              >
+                <use href="#car" />
+              </svg>
+            </div>
+            <div class="car-box__body">
+              <p class="slide__meta">2024 · Automatic</p>
+              <h1>Mercedes C-Class</h1>
+              <div class="price">€72 <small>/day</small></div>
+              <div class="car-box__list">
+                <div><span>Seats</span><strong>5</strong></div>
+                <div><span>Fuel</span><strong>Diesel</strong></div>
+                <div><span>Gearbox</span><strong>Automatic</strong></div>
+                <div><span>Year</span><strong>2024</strong></div>
+              </div>
+              <p class="lead" style="font-size: 14px">
+                Free cancellation before pick-up. Full tank, A/C and 24/7
+                roadside support included.
+              </p>
+            </div>
+          </div>
   </body>
 </html>
