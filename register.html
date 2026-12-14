@@ -37,6 +37,83 @@
       </div>
     </header>
 
+    <main class="auth">
+      <form class="auth__card" action="#" method="post">
+        <h1 class="display-2" style="font-size: 1.875rem">Create account</h1>
+        <p class="lead">Register to book and manage your rentals.</p>
+
+        <div class="field">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Username"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Password"
+            required
+            minlength="6"
+          />
+          <button
+            type="button"
+            class="btn toggle-password"
+            data-target="password"
+          >
+            Show
+          </button>
+        </div>
+        <div class="field">
+          <label for="role">Registration type</label>
+          <select id="role" name="role" required>
+            <option value="" disabled selected>Select...</option>
+            <option value="customer">Customer</option>
+            <option value="business">Business</option>
+          </select>
+        </div>
+        <div class="field">
+          <fieldset class="radio-group">
+            <legend>Preferred contact method</legend>
+            <label
+              ><input type="radio" name="contact" value="email" required />
+              Email</label
+            >
+            <label
+              ><input type="radio" name="contact" value="phone" required />
+              Phone</label
+            >
+          </fieldset>
+        </div>
+        <div class="field">
+          <label class="checkbox-group">
+            <input type="checkbox" name="terms" required /> I accept the terms
+            and conditions
+          </label>
+        </div>
+        <button type="submit" class="btn btn--primary">Register</button>
+        <p class="auth__alt">
+          Already have an account? <a href="login.html">Login</a>
+        </p>
+      </form>
+    </main>
+
     <footer class="footer">
       <div class="container">
         <div class="footer__top">
