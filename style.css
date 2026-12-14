@@ -722,3 +722,118 @@ section.block {
   color: var(--accent);
   font-weight: 600;
 }
+
+.booking {
+  padding: 40px 0 80px;
+  background: var(--bg-subtle);
+  min-height: calc(100vh - var(--nav-h));
+}
+.back {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.car-panel {
+  display: none;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+}
+.car-panel:target,
+.booking:not(:has(.car-panel:target)) .car-panel:first-of-type {
+  display: flex;
+}
+.car-panel > * {
+  min-width: 0;
+}
+.car-box,
+.book-form {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+.car-box {
+  flex: 1 1 480px;
+}
+.book-form {
+  flex: 1 1 480px;
+  padding: 28px;
+}
+.book-form h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 22px;
+}
+.form-row {
+  display: flex;
+  gap: 14px;
+}
+.form-row .field {
+  flex: 1;
+}
+.book-form .btn {
+  width: 100%;
+  height: 50px;
+  margin-top: 6px;
+}
+.book-note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 14px;
+  text-align: center;
+}
+
+.car-box__media {
+  position: relative;
+  aspect-ratio: 16/10;
+  background: var(--bg-subtle);
+  display: grid;
+  place-items: center;
+  padding: 8% 6% 2%;
+}
+.car-box__media svg {
+  width: 100%;
+  height: auto;
+}
+.car-box__body {
+  padding: 22px 26px 26px;
+}
+.car-box__body h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+.car-box__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 20px;
+  margin: 22px 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.car-box__list span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.car-box__list strong {
+  font-size: 15px;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --gutter: 18px;
+  }
+  .hero__grid,
+  .about,
+  .car-panel {
+    flex-direction: column;
+  }
+}
