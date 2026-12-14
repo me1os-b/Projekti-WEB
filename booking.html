@@ -179,5 +179,83 @@
               </p>
             </div>
           </div>
+          <form class="book-form" action="#" method="post">
+            <h2>Book this car</h2>
+            <input type="hidden" name="car" value="Mercedes C-Class" />
+            <div class="form-row">
+              <div class="field">
+                <label for="from-cclass">Pick-up</label
+                ><input id="from-cclass" name="from" type="date" required />
+              </div>
+              <div class="field">
+                <label for="to-cclass">Return</label
+                ><input id="to-cclass" name="to" type="date" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="name-cclass">Full name</label
+              ><input
+                id="name-cclass"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="email-cclass">Email</label
+              ><input
+                id="email-cclass"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="phone-cclass">Phone</label
+              ><input
+                id="phone-cclass"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required
+              />
+            </div>
+            <button class="btn btn--primary" type="submit">
+              Confirm booking
+            </button>
+            <p class="book-note">€72 per day · you only pay at pick-up</p>
+          </form>
+        </section>
+        <section class="car-panel" id="kodiaq">
+          <div class="car-box">
+            <div class="car-box__media">
+              <span class="badge">Family</span>
+              <svg
+                viewBox="0 0 400 170"
+                style="color: #6e6e73"
+                role="img"
+                aria-label="Family SUV"
+              >
+                <use href="#car" />
+              </svg>
+            </div>
+            <div class="car-box__body">
+              <p class="slide__meta">2022 · Manual</p>
+              <h1>Skoda Kodiaq</h1>
+              <div class="price">€58 <small>/day</small></div>
+              <div class="car-box__list">
+                <div><span>Seats</span><strong>7</strong></div>
+                <div><span>Fuel</span><strong>Diesel</strong></div>
+                <div><span>Gearbox</span><strong>Manual</strong></div>
+                <div><span>Year</span><strong>2022</strong></div>
+              </div>
+              <p class="lead" style="font-size: 14px">
+                Free cancellation before pick-up. Full tank, A/C and 24/7
+                roadside support included.
+              </p>
+            </div>
+          </div>
   </body>
 </html>
