@@ -8,8 +8,9 @@
       name="description"
       content="Choose your dates, compare cars and book online. Clear prices, no surprises at the counter."
     />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
       <symbol id="car" viewBox="0 0 400 170" fill="none">
@@ -133,6 +134,7 @@
         </nav>
       </div>
     </header>
+
     <main>
       <section id="home" class="hero">
         <div class="container hero__grid">
@@ -296,7 +298,67 @@
                 </article>
               </div>
             </div>
-            <footer class="footer">
+
+            <button
+              class="slider__btn slider__btn--prev"
+              type="button"
+              aria-label="Previous car"
+            >
+              &#8592;
+            </button>
+            <button
+              class="slider__btn slider__btn--next"
+              type="button"
+              aria-label="Next car"
+            >
+              &#8594;
+            </button>
+
+            <div class="slider__dots">
+              <button
+                class="slider__dot"
+                type="button"
+                aria-label="Car 1"
+                aria-current="true"
+              ></button>
+              <button
+                class="slider__dot"
+                type="button"
+                aria-label="Car 2"
+              ></button>
+              <button
+                class="slider__dot"
+                type="button"
+                aria-label="Car 3"
+              ></button>
+              <button
+                class="slider__dot"
+                type="button"
+                aria-label="Car 4"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="container">
+          <div class="cta">
+            <h2 class="display-2">Plan your next trip today.</h2>
+            <p>
+              Free cancellation before pick-up. Log in to see all your bookings
+              in one place.
+            </p>
+            <div class="cta__row">
+              <a class="btn btn--primary" href="login.html">Login</a>
+              <a class="btn btn--light" href="services.html">Our services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
       <div class="container">
         <div class="footer__top">
           <div class="footer__about">
@@ -328,6 +390,6 @@
       </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <script src="main.js"></script>
   </body>
 </html>

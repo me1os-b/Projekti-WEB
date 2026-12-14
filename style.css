@@ -339,6 +339,124 @@ main {
   font-size: 13px;
   color: var(--muted);
 }
+
+.slider {
+  position: relative;
+}
+.slider__viewport {
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+.slider__track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+.slide {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+.slide__media {
+  position: relative;
+  aspect-ratio: 16/10;
+  background: var(--bg-subtle);
+  display: grid;
+  place-items: center;
+  padding: 8% 6% 2%;
+}
+.slide__media svg {
+  width: 100%;
+  height: auto;
+}
+.badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.slide__body {
+  padding: 18px 22px 22px;
+}
+.slide__meta {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.slide__title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.slide__specs {
+  display: flex;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+.slide__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.price {
+  font-size: 20px;
+  font-weight: 700;
+}
+.price small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.slider__btn {
+  position: absolute;
+  top: calc(50% - 60px);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  z-index: 2;
+}
+.slider__btn:hover {
+  background: var(--bg-subtle);
+}
+.slider__btn--prev {
+  left: 12px;
+}
+.slider__btn--next {
+  right: 12px;
+}
+.slider__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+.slider__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: var(--border-strong);
+}
+.slider__dot[aria-current="true"] {
+  width: 24px;
+  background: var(--fg);
+}
+
 section.block {
   padding: 72px 0;
 }
@@ -461,6 +579,7 @@ section.block {
   font-size: 15px;
   margin-top: 6px;
 }
+
 .cta {
   background: var(--surface-dark);
   color: var(--on-dark);
