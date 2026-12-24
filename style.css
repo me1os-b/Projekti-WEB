@@ -722,7 +722,6 @@ section.block {
   color: var(--accent);
   font-weight: 600;
 }
-
 .booking {
   padding: 40px 0 80px;
   background: var(--bg-subtle);
@@ -837,7 +836,6 @@ section.block {
     flex-direction: column;
   }
 }
-
 
 .booking {
   padding-top: calc(var(--nav-h) + 40px);
