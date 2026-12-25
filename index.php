@@ -111,7 +111,7 @@
 
     <header class="nav">
       <div class="container nav__inner">
-        <a href="index.html" class="brand" aria-label="Anili home">
+        <a href="index.php" class="brand" aria-label="Anili home">
           <span class="brand__mark">R</span>Anili Car Rental
         </a>
 
@@ -126,11 +126,11 @@
         ></label>
 
         <nav class="nav__links" aria-label="Main">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="services.html">Services</a>
-          <a href="login.html" class="nav__login">Login</a>
-          <a href="register.html">Register</a>
+          <a href="index.php">Home</a>
+          <a href="about.php">About</a>
+          <a href="services.php">Services</a>
+          <a href="login.php" class="nav__login">Login</a>
+          <a href="register.php">Register</a>
         </nav>
       </div>
     </header>
@@ -146,10 +146,10 @@
               surprises at the counter.
             </p>
             <div class="hero__cta">
-              <a class="btn btn--primary" href="booking.html#polo"
+              <a class="btn btn--primary" href="booking.php#polo"
                 >Explore cars</a
               >
-              <a class="btn btn--outline" href="login.html">Login</a>
+              <a class="btn btn--outline" href="login.php">Login</a>
             </div>
             <div class="stats">
               <div><strong>40+</strong><span>Cars in the fleet</span></div>
@@ -194,7 +194,7 @@
                       <div class="price">€35 <small>/day</small></div>
                       <a
                         class="btn btn--primary btn--sm"
-                        href="booking.html#polo"
+                        href="booking.php#polo"
                         >Book</a
                       >
                     </div>
@@ -226,7 +226,7 @@
                       <div class="price">€72 <small>/day</small></div>
                       <a
                         class="btn btn--primary btn--sm"
-                        href="booking.html#cclass"
+                        href="booking.php#cclass"
                         >Book</a
                       >
                     </div>
@@ -258,7 +258,7 @@
                       <div class="price">€58 <small>/day</small></div>
                       <a
                         class="btn btn--primary btn--sm"
-                        href="booking.html#kodiaq"
+                        href="booking.php#kodiaq"
                         >Book</a
                       >
                     </div>
@@ -290,7 +290,7 @@
                       <div class="price">€64 <small>/day</small></div>
                       <a
                         class="btn btn--primary btn--sm"
-                        href="booking.html#rav4"
+                        href="booking.php#rav4"
                         >Book</a
                       >
                     </div>
@@ -350,8 +350,8 @@
               in one place.
             </p>
             <div class="cta__row">
-              <a class="btn btn--primary" href="login.html">Login</a>
-              <a class="btn btn--light" href="services.html">Our services</a>
+              <a class="btn btn--primary" href="login.php">Login</a>
+              <a class="btn btn--light" href="services.php">Our services</a>
             </div>
           </div>
         </div>
@@ -362,7 +362,7 @@
       <div class="container">
         <div class="footer__top">
           <div class="footer__about">
-            <a href="index.html" class="brand"
+            <a href="index.php" class="brand"
               ><span class="brand__mark">R</span>Anili Car Rental</a
             >
             <p>
@@ -373,14 +373,14 @@
           <div class="footer__cols">
             <div class="footer__col">
               <p>Explore</p>
-              <a href="index.html">Home</a>
-              <a href="about.html">About</a>
-              <a href="services.html">Services</a>
+              <a href="index.php">Home</a>
+              <a href="about.php">About</a>
+              <a href="services.php">Services</a>
             </div>
             <div class="footer__col">
               <p>Account</p>
-              <a href="login.html">Login</a>
-              <a href="register.html">Register</a>
+              <a href="login.php">Login</a>
+              <a href="register.php">Register</a>
             </div>
           </div>
         </div>

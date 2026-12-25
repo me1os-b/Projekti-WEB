@@ -13,7 +13,7 @@
   <body>
     <header class="nav">
       <div class="container nav__inner">
-        <a href="index.html" class="brand" aria-label="Anili Car Rental home">
+        <a href="index.php" class="brand" aria-label="Anili Car Rental home">
           <span class="brand__mark">R</span>Anili Car Rental
         </a>
 
@@ -28,11 +28,11 @@
         ></label>
 
         <nav class="nav__links" aria-label="Main">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="services.html">Services</a>
-          <a href="login.html" class="nav__login">Login</a>
-          <a href="register.html">Register</a>
+          <a href="index.php">Home</a>
+          <a href="about.php">About</a>
+          <a href="services.php">Services</a>
+          <a href="login.php" class="nav__login">Login</a>
+          <a href="register.php">Register</a>
         </nav>
       </div>
     </header>
@@ -119,7 +119,7 @@
         </div>
         <button type="submit" class="btn btn--primary">Register</button>
         <p class="auth__alt">
-          Already have an account? <a href="login.html">Login</a>
+          Already have an account? <a href="login.php">Login</a>
         </p>
       </form>
     </main>
@@ -128,7 +128,7 @@
       <div class="container">
         <div class="footer__top">
           <div class="footer__about">
-            <a href="index.html" class="brand"
+            <a href="index.php" class="brand"
               ><span class="brand__mark">R</span>Anili Car Rental</a
             >
             <p>
@@ -139,14 +139,14 @@
           <div class="footer__cols">
             <div class="footer__col">
               <p>Explore</p>
-              <a href="index.html">Home</a>
-              <a href="about.html">About</a>
-              <a href="services.html">Services</a>
+              <a href="index.php">Home</a>
+              <a href="about.php">About</a>
+              <a href="services.php">Services</a>
             </div>
             <div class="footer__col">
               <p>Account</p>
-              <a href="login.html">Login</a>
-              <a href="register.html">Register</a>
+              <a href="login.php">Login</a>
+              <a href="register.php">Register</a>
             </div>
           </div>
         </div>
