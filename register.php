@@ -72,6 +72,7 @@
             required
             minlength="6"
           />
+          
           <button
             type="button"
             class="btn toggle-password"
@@ -79,6 +80,7 @@
           >
             Show
           </button>
+        </div>
         </div>
          <div class="field">
           <label for="confirm-password">Confirm password</label>
